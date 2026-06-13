@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VellumGrid - Premium Wallpapers</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Geist:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#bdc2ff",
+                        "error-container": "#93000a",
+                        "secondary-fixed-dim": "#bec6e0",
+                        "error": "#ffb4ab",
+                        "surface-container-highest": "#26364a",
+                        "tertiary": "#c4c7c9",
+                        "on-background": "#d3e4fe",
+                        "secondary-container": "#3f465c",
+                        "inverse-surface": "#d3e4fe",
+                        "on-primary": "#00149e",
+                        "on-primary-container": "#e9e9ff",
+                        "primary-fixed": "#dfe0ff",
+                        "surface": "#031427",
+                        "background": "#031427",
+                        "on-tertiary-fixed": "#191c1e",
+                        "on-tertiary-fixed-variant": "#444749",
+                        "on-tertiary": "#2d3133",
+                        "surface-container-high": "#1b2b3f",
+                        "surface-container-low": "#0b1c30",
+                        "on-secondary": "#283044",
+                        "surface-variant": "#26364a",
+                        "on-surface": "#d3e4fe",
+                        "surface-bright": "#2a3a4f",
+                        "on-error": "#690005",
+                        "on-primary-fixed-variant": "#0020dc",
+                        "primary-container": "#3e52ff",
+                        "outline-variant": "#444656",
+                        "tertiary-fixed": "#e0e3e5",
+                        "on-surface-variant": "#c5c5d9",
+                        "surface-container-lowest": "#000f21",
+                        "secondary-fixed": "#dae2fd",
+                        "on-secondary-container": "#adb4ce",
+                        "on-tertiary-container": "#e9ebed",
+                        "inverse-primary": "#2f44f4",
+                        "primary-fixed-dim": "#bdc2ff",
+                        "inverse-on-surface": "#213145",
+                        "tertiary-container": "#676a6c",
+                        "on-secondary-fixed-variant": "#3f465c",
+                        "outline": "#8f8fa2",
+                        "tertiary-fixed-dim": "#c4c7c9",
+                        "surface-container": "#102034",
+                        "on-secondary-fixed": "#131b2e",
+                        "primary": "#bdc2ff",
+                        "on-error-container": "#ffdad6",
+                        "secondary": "#bec6e0",
+                        "surface-dim": "#031427",
+                        "on-primary-fixed": "#000965"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "8px",
+                        "margin-mobile": "16px",
+                        "base": "4px",
+                        "xl": "64px",
+                        "gutter": "16px",
+                        "sm": "16px",
+                        "md": "24px",
+                        "lg": "40px",
+                        "margin-desktop": "32px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "title-md": ["Inter"],
+                        "label-caps": ["Geist"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["24px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "title-md": ["20px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+            -webkit-font-smoothing: antialiased;
+        }
+        .glass-panel {
+            background: rgba(30, 41, 59, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .glass-nav {
+            background: rgba(3, 20, 39, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+        .ambient-glow {
+            box-shadow: 0 20px 40px -12px rgba(62, 82, 255, 0.15);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen flex flex-col pb-safe">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 glass-nav border-b border-outline-variant/30 shadow-sm transition-all duration-300 flex justify-between items-center px-margin-mobile h-16">
+<button class="text-on-surface-variant hover:bg-surface-variant/50 transition-colors active:scale-95 duration-200 rounded-full p-2 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile tracking-tighter text-on-surface">VellumGrid</h1>
+<button class="text-on-surface-variant hover:bg-surface-variant/50 transition-colors active:scale-95 duration-200 rounded-full p-2 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</header>
+<main class="flex-grow pt-24 px-margin-mobile">
+<!-- Hero Section -->
+<section class="mb-lg text-center flex flex-col items-center justify-center py-md">
+<h2 class="font-display-lg text-display-lg text-on-surface mb-sm">Elevate Your Screen</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md mx-auto">
+                Discover curated, high-resolution 4K wallpapers designed for modern displays. Premium aesthetics for your device.
+            </p>
+</section>
+<!-- Categories Grid -->
+<section class="mb-xl">
+<div class="grid grid-cols-2 gap-gutter md:grid-cols-3 lg:grid-cols-4">
+<!-- Category 1: Abstract -->
+<div class="flex flex-col group">
+<div class="relative w-full aspect-[9/16] rounded-xl overflow-hidden glass-panel ambient-glow mb-3">
+<img alt="Abstract Wallpaper" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A highly detailed 4K abstract wallpaper featuring dynamic, flowing geometric shapes in deep blues, electric purples, and neon pinks against a midnight black background. The composition is asymmetrical, with fluid lines and a sense of depth created by glowing light streaks. The lighting is dramatic, emphasizing the sleek, futuristic, and premium aesthetic of the design. Perfect for a modern OLED screen." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0zirNb3xVZwQzoSiRTq7_6LCZ4EiMzLcSQ6a23VPiADuBPpwQ4pinhvs-PtzgLqV5H2HiG63CxPjju4-cCc9KB8YSRL0zSrQ7mZvd-ZjkFISGX7JyYd3EJSWYTEpR-f8tK1zNAREvnilEavdkjzI36yzIbUMGOjK8aJubzzgyn7BW9Np8lfJBPodUorlMAVCDkz4U1k8r3XDqVf0mdrCvtTGHy4rh5BogtbtJPHM5mWwQ-YndDSuFLqTIT30yS4H3UnISr0v2g6U"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-4 left-4 right-4 z-10 flex justify-between items-end">
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Abstract</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant mt-1">4K UHD</p>
+</div>
+</div>
+</div>
+<button class="w-full bg-surface-container-high hover:bg-primary-container text-on-surface hover:text-on-primary-container font-label-caps text-label-caps py-3 rounded-lg transition-colors border border-outline-variant/30 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="download">download</span> Download
+                    </button>
+</div>
+<!-- Category 2: Nature -->
+<div class="flex flex-col group">
+<div class="relative w-full aspect-[9/16] rounded-xl overflow-hidden glass-panel ambient-glow mb-3">
+<img alt="Nature Wallpaper" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A breathtaking vertical perspective looking straight up into a dense, misty evergreen forest. The towering pine trees fade into a moody, atmospheric fog at the canopy. The color palette is rich with deep greens, slate grays, and soft, diffused natural light filtering through the mist. The mood is serene, isolated, and incredibly sharp, showcasing a premium nature aesthetic suitable for a high-end mobile display." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1VVSRFPge_equnwe8pNHxAUf2MqG1LUxtV3XNthQneJCtwsM0zBy28s4p09wH5F5JsX-IPE1ryEMuyE5iy7lJbRlTwGMlthUW5157_j6WSA8R43EkqHj9r9r9ybkKeMoSzowDVa3_91YCTFDSHO-2_zQCchghkRPXpPTukl3oMvSwLatxxHt5Ry1bkgwRjO3klBCTSnVqkth5rmI210CXo-jJWWXtd7LrMSx-c5fDTy5K6va1bHY2xrbAwaXZAO0V1r6x9WtI1rI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-4 left-4 right-4 z-10 flex justify-between items-end">
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Nature</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant mt-1">4K UHD</p>
+</div>
+</div>
+</div>
+<button class="w-full bg-surface-container-high hover:bg-primary-container text-on-surface hover:text-on-primary-container font-label-caps text-label-caps py-3 rounded-lg transition-colors border border-outline-variant/30 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="download">download</span> Download
+                    </button>
+</div>
+<!-- Category 3: Landscapes -->
+<div class="flex flex-col group">
+<div class="relative w-full aspect-[9/16] rounded-xl overflow-hidden glass-panel ambient-glow mb-3">
+<img alt="Landscapes Wallpaper" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A spectacular vertical panorama of jagged, dark mountain peaks at dusk. The sky above is a gradient of deep twilight blue fading into vibrant, fiery orange at the horizon. The mountains are silhouetted against the bright sky, with crisp, sharp edges. The lighting is cinematic, capturing the raw power and beauty of the landscape with a premium, high-contrast dark aesthetic ideal for AMOLED screens." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdIQLPn7ZG3kjVI5Q693S8AGKDxMuTk2b1iFuANpfkL8EY9-sQL5TEt1u1lhghYab-5C5TIIB0Qthz8nC0HttZg3vZ8fMo_oG05yjdgQekBAfNMwwfXi1UJNLrukHaLANrUPCvUIhe-pLQPZ33FY1AuBWB2I-z1mI-bDAeJE7A7SouR6qU-QsRikUh1ZK6GnMBaKEBh-N8ROdBieZDvgIhgFRjkzY-rmuwddujOzQLUZWjBeAWwSI75kcLQX4Az_UAYOgowddHIHQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-4 left-4 right-4 z-10 flex justify-between items-end">
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Landscapes</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant mt-1">4K UHD</p>
+</div>
+</div>
+</div>
+<button class="w-full bg-surface-container-high hover:bg-primary-container text-on-surface hover:text-on-primary-container font-label-caps text-label-caps py-3 rounded-lg transition-colors border border-outline-variant/30 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="download">download</span> Download
+                    </button>
+</div>
+<!-- Category 4: Minimalist -->
+<div class="flex flex-col group">
+<div class="relative w-full aspect-[9/16] rounded-xl overflow-hidden glass-panel ambient-glow mb-3">
+<img alt="Minimalist Wallpaper" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="An ultra-minimalist digital composition featuring a single, perfect white sphere floating in a vast, empty expanse of dark charcoal grey. The lighting is incredibly soft and directional, creating a smooth, subtle gradient on the sphere and a long, faint shadow that grounds the image slightly. The design embraces extreme negative space and pristine geometric purity, conveying a calm, sophisticated, and premium modern aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGtrWNq5hC-YWJ-eknkCQaR3sMQne7KmSnTvnYphLhS82axhc4K5_7bcTpSyoNvoxrX8iWSRyIxE1jqGmbJua02zTulkrYylCPm5MbMd_7IXE_6A8ufP2ULsHuBSFIJYuEqmvDhFRcg02YK5Q08ylWLvcB8cmayC2awidf5-sVVLKuC-GNA0u44s89fMek9oJB39d6C_he3vBXwLzB18kriBYhoxg6_s9dtDCrzUyGhSHbJkoznKjRvMwfSBKwoQlPVF2uM8-S5PQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-4 left-4 right-4 z-10 flex justify-between items-end">
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Minimalist</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant mt-1">4K UHD</p>
+</div>
+</div>
+</div>
+<button class="w-full bg-surface-container-high hover:bg-primary-container text-on-surface hover:text-on-primary-container font-label-caps text-label-caps py-3 rounded-lg transition-colors border border-outline-variant/30 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="download">download</span> Download
+                    </button>
+</div>
+<!-- Category 5: Animals -->
+<div class="flex flex-col group">
+<div class="relative w-full aspect-[9/16] rounded-xl overflow-hidden glass-panel ambient-glow mb-3">
+<img alt="Animals Wallpaper" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A striking, close-up portrait of a majestic lion's face, half-submerged in deep shadow. The visible half is illuminated by a stark, cool moonlight, highlighting the intricate details of its fur, the intensity of its golden eye, and the power of its mane. The background is pure, endless black. The style is hyper-realistic and dramatic, offering a powerful, premium wildlife image perfect for a dark-mode mobile wallpaper." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhILPTIgKH_EE81qlcd7uAhC-ghVm1ohRdgxzgr0gM8wlm1VcuBjQN5X37wpwX_a6fjGwn94kMeOye5x50LmFpflW0LmZNXEaBC-zdSODLhiLlHsb3ICHEu2hGsLKxDEiu5Yrh3AWBOIyLj8Z36UL5UWQhxJwSnKuWvL1bGPk-jwQOZKwXvEtWG49jB1KTv1FNwtBbSldZ-wG0J8K68YIANfbjRqe90KruFtiWFHFLuiXCijHL97sfGYGU37lTLUNCFmzxFBHkT7A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-4 left-4 right-4 z-10 flex justify-between items-end">
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Animals</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant mt-1">4K UHD</p>
+</div>
+</div>
+</div>
+<button class="w-full bg-surface-container-high hover:bg-primary-container text-on-surface hover:text-on-primary-container font-label-caps text-label-caps py-3 rounded-lg transition-colors border border-outline-variant/30 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]" data-icon="download">download</span> Download
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 rounded-t-xl bg-surface/80 backdrop-blur-lg border-t border-outline-variant/20 shadow-[0_-4px_20px_rgba(0,0,0,0.1)] flex justify-around items-center h-20 pb-safe px-4">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="explore" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="font-label-caps text-label-caps mt-1">Explore</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="font-label-caps text-label-caps mt-1">Categories</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+<span class="font-label-caps text-label-caps mt-1">Saved</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label-caps text-label-caps mt-1">Settings</span>
+</a>
+</nav>
+<!-- Footer -->
+<footer class="w-full py-12 px-margin-mobile mb-20 md:mb-0 bg-surface-container-lowest border-t border-outline-variant/10 flex flex-col items-center gap-4 text-center">
+<h4 class="font-title-md text-title-md text-on-surface mb-2">VellumGrid</h4>
+<div class="flex gap-6 mb-4">
+<a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Instagram</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">X</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Pinterest</a>
+</div>
+<div class="flex gap-4">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Terms of Service</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" href="#">Contact Support</a>
+</div>
+<p class="font-body-sm text-body-sm text-secondary mt-4">© 2024 VellumGrid Premium Wallpapers</p>
+</footer>
+</body></html>
